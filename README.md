@@ -31,10 +31,11 @@ The site is currently configured with the public URL and metadata for the Cloudf
 
 - Verify every project URL before describing it as a live demonstration.
 - Keep project status and personal contribution descriptions accurate.
-- Optimise profile and project images before replacing the existing assets.
-- Test navigation, project filters, keyboard access and mobile layouts after content changes.
+- Optimise profile and project images; the current PNG assets are relatively large and should be converted to appropriately sized WebP/AVIF files before replacing them.
+- Test navigation, project filters, keyboard access, mobile layouts, image loading and Core Web Vitals after content changes.
+- Label client work, demonstrations, concepts and prototypes accurately; do not imply that a visible interface is production-ready.
 - Update the sitemap `lastmod` value only when the public page is materially changed.
 
 ## Notes
 
-The project is intentionally kept as a lightweight static site. A framework or build pipeline is not required for its current scope.
+The project is intentionally kept as a lightweight static site. A framework or build pipeline is not required for its current scope. Image optimisation and a real-device performance audit remain worthwhile before treating the site as finished.

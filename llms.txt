@@ -7,20 +7,27 @@
 - IT operations, support, hardware troubleshooting and infrastructure
 - LAN/WAN networking and systems integration
 - Website and custom software development
-- AI assistants, chatbots, RAG-based knowledge systems and workflow automation
+- AI assistants, chatbots, retrieval-augmented generation (RAG) and workflow automation
 - CRM and business applications
-- CCTV and access control integration
+- CCTV and access-control integration
 
 ## Selected portfolio projects
 
-- AI HR Assistant: AI chatbot for answering HR policy questions from a company knowledge base, with source citations and an admin upload dashboard.
-- Agape: Church management platform with member management, events, pastoral care, volunteer coordination and giving tracking.
+The website links to selected project interfaces and examples. Individual project scope, implementation depth and deployment status vary; a project link should not be interpreted as a claim that the system is in production for a paying client.
+
+- AI HR Assistant: HR policy chatbot using a company knowledge base, with source citations and an administration interface.
+- Agape: Church management platform concept covering members, events, pastoral care, volunteers and giving records.
 - ALANIC Technical Services: Business website for a Dubai-based technical services company.
-- OptiCRM: Optical business CRM covering customers, prescriptions, orders, lab tracking and WhatsApp integration.
+- OptiCRM: Optical business CRM concept covering customers, prescriptions, orders, lab tracking and WhatsApp-related workflows.
 - Cadence: Productivity and task management application with project and Kanban workflows.
-- DuneSuite: Desert safari operations platform covering leads, bookings, payments, vehicles, drivers and customer reviews.
+- DuneSuite: Desert safari operations platform concept covering leads, bookings, payments, vehicles, drivers and customer reviews.
+
+## Experience
+
+The website presents selected professional roles. Earlier career experience includes hardware engineering and hands-on IT work; the public timeline is not a complete employment history.
 
 ## Contact
 
 - Email: osbornefernds@gmail.com
+- LinkedIn: https://www.linkedin.com/in/osborneferds/
 - Website: https://ozzy.osbornefernds.workers.dev/

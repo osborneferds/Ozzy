@@ -15,12 +15,12 @@
 
 The website links to selected project interfaces and examples. Individual project scope, implementation depth and deployment status vary; a project link should not be interpreted as a claim that the system is in production for a paying client.
 
-- AI HR Assistant: HR policy chatbot using a company knowledge base, with source citations and an administration interface.
-- Agape: Church management platform concept covering members, events, pastoral care, volunteers and giving records.
-- ALANIC Technical Services: Business website for a Dubai-based technical services company.
-- OptiCRM: Optical business CRM concept covering customers, prescriptions, orders, lab tracking and WhatsApp-related workflows.
-- Cadence: Productivity and task management application with project and Kanban workflows.
-- DuneSuite: Desert safari operations platform concept covering leads, bookings, payments, vehicles, drivers and customer reviews.
+- AI HR Assistant: demonstration of an HR policy chatbot using a company knowledge base, source citations and an administration interface.
+- Agape: application concept covering church members, events, pastoral care, volunteers and giving records.
+- ALANIC Technical Services: client business website for a Dubai-based technical services company.
+- OptiCRM: optical CRM concept covering customers, prescriptions, orders, lab tracking and WhatsApp-related workflows.
+- Cadence: productivity application prototype covering project and Kanban workflows.
+- DuneSuite: desert safari operations platform concept covering leads, bookings, payments, vehicles, drivers and customer reviews. It is not currently presented as a production-secure multi-tenant SaaS.
 
 ## Experience
 

@@ -1,0 +1,26 @@
+# Osborne Fernandes
+
+> Professional portfolio of Osborne Fernandes, an IT Operations Lead and technology consultant with 30+ years of experience across hardware engineering, IT operations, networking, software development and applied AI automation.
+
+## Professional focus
+
+- IT operations, support, hardware troubleshooting and infrastructure
+- LAN/WAN networking and systems integration
+- Website and custom software development
+- AI assistants, chatbots, RAG-based knowledge systems and workflow automation
+- CRM and business applications
+- CCTV and access control integration
+
+## Selected portfolio projects
+
+- AI HR Assistant: AI chatbot for answering HR policy questions from a company knowledge base, with source citations and an admin upload dashboard.
+- Agape: Church management platform with member management, events, pastoral care, volunteer coordination and giving tracking.
+- ALANIC Technical Services: Business website for a Dubai-based technical services company.
+- OptiCRM: Optical business CRM covering customers, prescriptions, orders, lab tracking and WhatsApp integration.
+- Cadence: Productivity and task management application with project and Kanban workflows.
+- DuneSuite: Desert safari operations platform covering leads, bookings, payments, vehicles, drivers and customer reviews.
+
+## Contact
+
+- Email: osbornefernds@gmail.com
+- Website: https://ozzy.osbornefernds.workers.dev/
